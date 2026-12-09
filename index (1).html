@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SignWise – Sign Language Learning Website</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Karla:wght@400;700&family=Caveat:wght@600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#top">SignWise</a>
+  <nav>
+    <a href="#alphabet">Alphabet</a>
+    <a href="#vocab">Vocabulary</a>
+    <a href="#speller">Fingerspell</a>
+    <a href="#practice">Practice</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div>
+      <p class="note">hello! start here &darr;</p>
+      <h1>Learn to sign, one handshape at a time.</h1>
+      <p>Go through the alphabet, pick up everyday words, spell your own name and then test yourself with a quiz. It takes about ten minutes to learn your first few signs.</p>
+      <a class="btn" href="#alphabet">Start learning</a>
+      <a class="btn alt" href="#practice">Jump to quiz</a>
+      <p class="small"><span id="cw"></span> vocabulary words &middot; 26 letters &middot; 2 quizzes</p>
+    </div>
+    <div class="spellbox" id="hh" aria-label="The word SIGN in fingerspelling"></div>
+  </div>
+
+  <section id="alphabet">
+    <h2>The manual alphabet</h2>
+    <p class="sub">Every letter has its own handshape. Click a card to highlight it. Letters tagged “motion” need you to move your hand.</p>
+    <div class="grid" id="abc"></div>
+  </section>
+
+  <section id="vocab">
+    <h2>Everyday vocabulary</h2>
+    <p class="sub">Choose a category, then click a card to flip it and see how the sign is made.</p>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="vg"></div>
+  </section>
+
+  <section id="speller">
+    <h2>Fingerspell your name</h2>
+    <p class="sub">Type anything and it turns into signs.</p>
+    <div class="panel">
+      <input id="nm" value="Sourabh" placeholder="Type a name..." maxlength="24" aria-label="Text to fingerspell">
+      <div id="out"></div>
+    </div>
+  </section>
+
+  <section id="practice">
+    <h2>Quiz time</h2>
+    <p class="sub">10 questions a round. Pick a quiz type.</p>
+    <div class="panel">
+      <div class="tabs">
+        <button class="chip on" id="t1">Guess the letter</button>
+        <button class="chip" id="t2">Match the sign</button>
+      </div>
+      <div id="qz"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Made by Sourabh Hirkane &middot; Web Technology Lab (34261107) &middot; MITS-DU, Gwalior<br>
+  Signs are from American Sign Language (ASL). The hand drawings are simplified, so follow the written guide too.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
